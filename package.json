@@ -1,0 +1,5 @@
+{
+  "name": "solpocket-audit", "private": true, "version": "1.0.0",
+  "type": "module", "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.mjs", "test": "node --test", "example": "node tools/example.mjs" }
+}

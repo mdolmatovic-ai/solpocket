@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.netlify/
+node_modules/
+*.log
+*.tmp
+.DS_Store
+.vscode/
+.local-runtime
+__pycache__/
+.local/
