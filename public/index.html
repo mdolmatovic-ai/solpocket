@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolPocket · Solana wallet checkup</title>
+<meta name="description" content="Find refundable Solana deposits and check real swap quotes for small balances. Only a public address is needed.">
+<meta name="theme-color" content="#f7f8ef"><link rel="icon" href="/logo.svg">
+<link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app.css"><script type="module" src="/app.js"></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="/"><img src="/logo.svg" alt="" width="39" height="39">SolPocket</a>
+<div class="navlinks"><button id="about"><i data-icon="question"></i><span data-i="how">How it works</span></button>
+<button id="currency" class="pill">USD</button><button id="language" class="pill">RU</button></div></nav></header>
+<main class="wrap">
+<section class="hero">
+<div class="copy">
+<div class="kicker"><i data-icon="shield"></i><span data-i="kicker">Read-only · Solana mainnet</span></div>
+<h1><span data-i="find">Find what your</span><br><em data-i="left">wallet left behind.</em></h1>
+<p data-i="intro">Check empty accounts for refundable SOL and see what your small token balances could sell for.</p>
+<form id="search" novalidate><i data-icon="wallet"></i><input id="address" aria-label="Public Solana address" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste a public Solana address"><button id="go" class="primary"><span data-i="scan">Scan wallet</span><i data-icon="arrow"></i></button></form>
+<p id="error" role="alert" hidden></p>
+<div class="quick"><button id="sample"><i data-icon="spark"></i><span data-i="try">Try the sample wallet</span></button><span data-i="privacy">No connection or signature</span></div>
+</div>
+<img class="hero-art" src="/wallet.svg" alt="" width="496" height="325">
+</section>
+<div role="status" id="progress" hidden></div>
+<section id="report" hidden></section>
+<noscript>SolPocket needs JavaScript to check addresses.</noscript>
+<footer><span><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer">Data by Coingecko API ↗</a> · GeckoTerminal · Solana · Jupiter</span><span data-i="readonly">SolPocket never moves funds.</span></footer>
+</main>
+<dialog id="dialog"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="dialogbody"></div></dialog>
+</body></html>
